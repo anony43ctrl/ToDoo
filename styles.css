@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  background: rgba(20, 20, 20, 0.45);
+  backdrop-filter: blur(10px);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  zoom: 100%; /* forces default scaling */
+
+
+  -webkit-app-region: drag;
+}
+
+input, li {
+  -webkit-app-region: no-drag;
+}
+
+h3 {
+  margin-top: 0;
+}
+
+input {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+
+}
+
+li {
+  list-style: none;
+  cursor: pointer;
+  margin-bottom: 6px;
+  font-size: 16px;
+}
